@@ -1,0 +1,238 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #131314; 
+    color: #e3e3e3;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.ai-app {
+    display: flex;
+    width: 100%;
+    height: 100vh;
+}
+
+/* --- تصميم القائمة الجانبية --- */
+.sidebar {
+    width: 260px;
+    background-color: #1e1f20;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 20px 12px;
+    transition: all 0.3s;
+}
+
+.sidebar-top, .sidebar-bottom {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.menu-btn {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    align-self: flex-start;
+    padding: 10px;
+    border-radius: 50%;
+}
+
+.menu-btn:hover, .sidebar-item:hover {
+    background-color: #282a2c;
+}
+
+.new-chat-btn {
+    background-color: #1a1a1c;
+    border: none;
+    color: #8e918f;
+    padding: 14px;
+    border-radius: 50px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 14px;
+}
+
+.sidebar-item {
+    background: none;
+    border: none;
+    color: #e3e3e3;
+    padding: 12px;
+    text-align: right;
+    border-radius: 50px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 14px;
+}
+
+/* --- المنطقة الرئيسية للمحتوى --- */
+.main-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    position: relative;
+}
+
+/* الهيدر العلوي */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+}
+
+.dropdown-model {
+    font-size: 18px;
+    font-weight: 500;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.upgrade-btn {
+    background-color: #1a73e8;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* --- صندوق الشات والرسائل --- */
+.chat-container {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px 15%; 
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.message {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    width: 100%;
+}
+
+.avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.bg-ai {
+    background: linear-gradient(45deg, #4285f4, #9b51e0);
+}
+
+.bg-user {
+    background-color: #565869;
+}
+
+.text {
+    font-size: 16px;
+    line-height: 1.6;
+    white-space: pre-wrap;
+    color: #e3e3e3;
+}
+
+/* --- حقل الإدخال السفلي --- */
+.input-container {
+    padding: 10px 15% 25px 15%;
+    background-color: #131314;
+}
+
+.input-wrapper {
+    background-color: #1e1f20;
+    border-radius: 30px;
+    padding: 15px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#userInput {
+    background: none;
+    border: none;
+    outline: none;
+    color: white;
+    font-size: 16px;
+    resize: none;
+    width: 100%;
+    max-height: 200px;
+}
+
+.input-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.right-actions, .left-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.action-btn {
+    background: none;
+    border: none;
+    color: #c4c7c5;
+    font-size: 18px;
+    cursor: pointer;
+    padding: 8px;
+    border-radius: 50%;
+}
+
+.action-btn:hover {
+    background-color: #282a2c;
+}
+
+.model-badge {
+    background-color: #282a2c;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    color: #c4c7c5;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.send-btn {
+    background: none;
+    border: none;
+    color: #4285f4;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.disclaimer {
+    text-align: center;
+    font-size: 12px;
+    color: #8e918f;
+    margin-top: 10px;
+}
+
+/* نقط التحميل والتفكير */
+.thinking::after {
+    content: '...';
+    animation: blink 1s infinite;
+}
+@keyframes blink { 50% { opacity: 0; } }

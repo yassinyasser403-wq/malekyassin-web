@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI المتطور</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="ai-app">
+        
+        <aside class="sidebar">
+            <div class="sidebar-top">
+                <button class="new-chat-btn"><i class="fas fa-plus"></i> <span>محادثة جديدة</span></button>
+            </div>
+            <div class="sidebar-bottom">
+                <button class="sidebar-item"><i class="fas fa-cog"></i> <span>الإعدادات</span></button>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            
+            <header class="main-header">
+                <div class="dropdown-model">
+                    <span>AI</span> <i class="fas fa-chevron-down"></i>
+                </div>
+            </header>
+
+            <div class="chat-container" id="chatBox">
+                <div class="message bot-message">
+                    <div class="avatar bg-ai"></div>
+                    <div class="text">مرحباً ياسين! أنا نموذج AI المطور الخاص بك. كيف يمكنني مساعدتك اليوم؟</div>
+                </div>
+            </div>
+
+            <footer class="input-container">
+                <div class="input-wrapper">
+                    <textarea id="userInput" placeholder="اسأل AI" rows="1" oninput="autoGrow(this)" onkeydown="handleKey(event)"></textarea>
+                    
+                    <div class="input-actions">
+                        <div class="right-actions">
+                            </div>
+                        <div class="left-actions">
+                            <div class="model-badge"><i class="fas fa-bolt"></i> Flash</div>
+                            <button id="sendBtn" class="send-btn" onclick="sendMessage()"><i class="fas fa-paper-plane"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <p class="disclaimer">قد يعرض AI معلومات غير دقيقة، بما في ذلك معلومات عن الأشخاص، لذا يرجى التحقق من ردوده.</p>
+            </footer>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
